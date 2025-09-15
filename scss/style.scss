@@ -1,0 +1,637 @@
+$primary: black;
+
+@mixin flex-col($gap) {
+  display: flex;
+  flex-direction: column;
+  gap: $gap;
+}
+
+h1 {
+  font-size: 48px;
+}
+
+section {
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+section:nth-child(4) {
+  background-color: $primary;
+}
+
+section:nth-child(6) {
+  background-color: $primary;
+}
+
+.normal {
+  font-weight: 400;
+}
+
+.header {
+  font-size: 48px;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.hero {
+  position: relative;
+  display: flex;
+  padding: 0 32px;
+}
+
+.hero-content {
+  position: absolute;
+  @include flex-col(48px);
+  justify-content: end;
+  height: 100%;
+  z-index: 1;
+}
+
+.hero-description {
+  max-width: 701px;
+  font-size: 24px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.hero-image {
+  margin-left: auto;
+}
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+}
+
+.hero-links {
+  display: flex;
+  gap: 48px;
+}
+
+.hero-links .hero-icon {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  border-radius: 8px;
+  font-size: 32px;
+  color: black;
+  transition: all 0.2s ease-in-out;
+}
+
+.hero-links .hero-icon:hover {
+  background-color: #f0f0f0;
+  cursor: pointer;
+}
+
+.hero-links .hero-icon:active {
+  background-color: black;
+  color: white;
+  border-color: black;
+  transform: scale(0.95);
+}
+.mobile {
+  display: none;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.skill-card {
+  display: flex;
+  height: 180px;
+  width: 186px;
+  padding: 16px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  border-radius: 8px;
+  border: 1px solid $primary;
+  transition: all 0.2s ease-in-out;
+}
+
+.skill-card:active {
+  background-color: black;
+}
+
+.skill-card i {
+  font-size: 48px;
+  color: black;
+  transition: all 0.2s ease-in-out;
+}
+
+.skill-card:active i {
+  color: white;
+}
+
+.skill-card p {
+  font-size: 18px;
+  font-weight: 800;
+  color: black;
+  transition: all 0.2s ease-in-out;
+}
+
+.skill-card:active p {
+  color: white;
+}
+
+.white {
+  color: white;
+  padding: 100px 0;
+}
+
+.experience-container {
+  @include flex-col(20px);
+}
+
+.experience-card {
+  @include flex-col(16px);
+  padding: 24px 16px;
+  border-radius: 8px;
+  border: 1px solid #fff;
+  margin-left: 16px;
+  margin-right: 16px;
+  transition: all 0.2s ease-in-out;
+}
+
+.experience-card:active {
+  background-color: rgb(67, 67, 67);
+  border-color: rgb(67, 67, 67);
+}
+
+.experience-card .header-wrapper {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.experience-card .card-header {
+  font-size: 30px;
+  margin: 0;
+}
+.experience-card .card-description {
+  font-size: 18px;
+}
+
+.experience-card .experience-icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.about {
+  display: flex;
+  justify-content: space-between;
+  gap: 123px;
+}
+
+.about-content .header {
+  text-align: left;
+}
+.about-content .about-description {
+  @include flex-col(20px);
+  font-size: 16px;
+  line-height: 26px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.projects-content {
+  @include flex-col(32px);
+}
+
+.project {
+  display: flex;
+  gap: 124px;
+}
+.project .project-image {
+  height: 338px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.project .project-image img {
+  -o-object-fit: cover;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+.project .project-info {
+  @include flex-col(20px);
+  justify-content: space-between;
+
+  max-width: 495px;
+}
+.project .project-info .number {
+  font-size: 48px;
+}
+.project .project-info .project-title {
+  font-size: 30px;
+}
+.project .project-info .project-description {
+  color: rgba(255, 255, 255, 0.6);
+}
+.project .more-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 16px 20px;
+  border-radius: 8px;
+  margin-right: auto;
+}
+
+.project:nth-child(even) .project-image {
+  order: 1;
+}
+
+.contacts {
+  flex-shrink: 1;
+  flex-grow: 2;
+  max-width: 598px;
+}
+.contacts h2 {
+  font-size: 48px;
+  line-height: 48px;
+}
+.contacts .description {
+  margin: 32px 0;
+  color: rgba(0, 0, 0, 0.6);
+  line-height: 24px;
+}
+.call-me {
+  display: flex;
+  justify-content: space-between;
+  gap: 123px;
+  align-items: flex-start;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 495px;
+}
+.field-container {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  padding: 0 16px;
+  height: 56px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+}
+
+.field-container .field {
+  color: #888;
+  font-size: 16px;
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+}
+
+/* Стили для всех полей, чтобы убрать прокрутку и ограничить текст */
+.field-container .field {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap; /* Важно для input */
+}
+
+.textarea-container {
+  height: 120px;
+  align-items: flex-start;
+  padding-top: 16px;
+}
+
+/* Переопределение стилей для textarea, чтобы текст мог переноситься */
+.textarea-container .field {
+  resize: none; /* Убирает возможность ручного изменения размера */
+  white-space: normal; /* Возвращает нормальный перенос текста */
+  height: 100%; /* Заставляет textarea занимать всю доступную высоту */
+}
+
+.form-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.form-bottom .hero-links {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  background-color: #000;
+  color: #fff;
+  padding: 16px 24px;
+  border-radius: 8px;
+  font-size: 24px;
+  cursor: pointer;
+  border: none;
+  flex-shrink: 0;
+}
+
+.contacts h2 {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.contacts .description {
+  font-size: 16px;
+  color: #777;
+  max-width: 400px;
+  margin-top: 20px;
+}
+
+.email,
+.phone {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.email i,
+.phone i {
+  font-size: 24px;
+  margin-right: 12px;
+}
+
+.email span,
+.phone span {
+  font-family: "Open Sans", sans-serif;
+  font-size: 20px;
+  color: #000;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.nav-list {
+  display: flex;
+  font-size: 16px;
+  gap: 48px;
+}
+.nav-list a {
+  color: #000;
+}
+.resume-btn {
+  background-color: $primary;
+  font-size: 16px;
+  color: white;
+  padding: 16px 20px;
+  border-radius: 8px;
+}
+
+.hamburger-menu {
+  display: none;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  justify-content: center;
+  align-items: center;
+}
+
+.hamburger-menu .burger-icon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.footer {
+  background-color: #000;
+  color: #fff;
+  padding: 20px;
+}
+
+.footer-logo {
+  font-size: 24px;
+}
+
+@media (max-width: 1275px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-content {
+    position: static;
+    order: 1;
+    margin-bottom: 24px;
+    gap: 24px;
+  }
+
+  .hero-image {
+    order: 0;
+    margin-left: 0;
+  }
+
+  .hero-description {
+    font-size: 20px;
+    max-width: none;
+  }
+
+  .skills-container {
+    width: 638px;
+    margin: 0 auto;
+  }
+
+  .about {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .about-content .header {
+    text-align: left;
+  }
+
+  section {
+    margin-top: 50px;
+    margin-bottom: 50px;
+  }
+  .white {
+    padding: 32px;
+  }
+  .experience-card {
+    margin-left: 0px;
+    margin-right: 0px;
+  }
+  .hero-links {
+    gap: 24px;
+  }
+  .nav-list,
+  .resume {
+    display: none;
+  }
+  .hamburger-menu {
+    display: flex;
+  }
+
+  .project {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .project:nth-child(even) {
+    flex-direction: column-reverse;
+  }
+
+  .form,
+  .contacts .description {
+    max-width: 1275px;
+  }
+
+  .project .project-info {
+    max-width: 1275px;
+  }
+  .call-me {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 40px;
+  }
+  .form-bottom .hero-links {
+    gap: 24x;
+    margin-left: 24px;
+  }
+  .form-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+  .btn {
+    flex-grow: 1;
+  }
+}
+
+@media (max-width: 726px) {
+  .hero-description {
+    font-size: 16px;
+  }
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .header {
+    font-size: 36px;
+  }
+
+  .skills-container {
+    width: 392px;
+    margin: 0 auto;
+    justify-content: space-around;
+  }
+
+  .experience-card .card-header {
+    font-size: 18px;
+  }
+  .experience-card .card-description {
+    font-size: 15px;
+  }
+  .about-content .about-description {
+    font-size: 15px;
+  }
+
+  .hero-image {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 500px;
+  }
+
+  .hero-image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .avatar {
+    width: 100%;
+    height: auto;
+  }
+
+  .white {
+    padding: 25px;
+  }
+  .hero-links {
+    gap: 16px;
+  }
+  .hero-links .hero-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 24px;
+  }
+  .project .project-info .project-title {
+    font-size: 24px;
+  }
+  .project .project-info .project-description {
+    font-size: 15px;
+  }
+  .project .project-info .number {
+    font-size: 36px;
+  }
+  .form-bottom .hero-links {
+    display: none;
+  }
+  .mobile {
+    display: flex;
+  }
+}
+@media (max-width: 475px) {
+  .skills-container {
+    gap: 10px;
+    width: 310px;
+  }
+  .skill-card {
+    height: 150px;
+    width: 150px;
+  }
+}
+@media (max-width: 360px) {
+  .hero-image {
+    transform: translateX(-60%);
+  }
+  .hero-title {
+    font-size: 30px;
+  }
+  .hero-content {
+    margin-top: 24px;
+  }
+  .container {
+    padding: 0 16px;
+  }
+
+  .white {
+    padding: 20px;
+  }
+
+  .experience-card .header-wrapper {
+    gap: 16px;
+  }
+
+  .header {
+    margin-bottom: 16px;
+  }
+}
+@media (prefers-color-scheme: dark) {
+}
